@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/ashloop_demo.db
+data/ashloop_demo.db-shm
+data/ashloop_demo.db-wal
+data/ashloop.db
+data/ashloop.db-shm
+data/ashloop.db-wal
